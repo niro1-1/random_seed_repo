@@ -1,0 +1,4 @@
+# Updated dependencies
+
+# Example: bumping a dependency
+# dependency_name = "new_version"
